@@ -1,0 +1,448 @@
+/* --- GENEL STİLLER --- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      :root {
+        --cream: #f5f1e8;
+        --charcoal: #2c2c2c;
+        --pale-gold: #d4af6a;
+      }
+      body {
+        font-family: "Roboto", Arial, sans-serif;
+        background-color: var(--cream);
+        color: var(--charcoal);
+        line-height: 1.6;
+      }
+
+      /* --- NAVIGATION --- */
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background-color: rgba(245, 241, 232, 0.98);
+        padding: 1rem 2rem;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+      .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+      }
+      .nav-links a {
+        color: var(--charcoal);
+        text-decoration: none;
+        font-weight: 400;
+        transition: color 0.3s;
+      }
+      .nav-links a:hover {
+        color: var(--pale-gold);
+      }
+      .mobile-menu {
+        display: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      /* --- HERO SECTION --- */
+      .hero {
+        margin-top: 70px;
+        height: 92vh;
+        position: relative;
+        background-image: url(../img/brendan-church-tX_WLctdhvw-unsplash.jpg); 
+        background-size: cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .hero-content {
+        color: white;
+        z-index: 10;
+      }
+      .hero h1 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 4rem;
+        margin-bottom: 1rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+      }
+      .hero p {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+      }
+      .cta-button {
+        display: inline-block;
+        background-color: var(--pale-gold);
+        color: var(--charcoal);
+        padding: 1.2rem 2.5rem;
+        font-size: 1.2rem;
+        font-weight: 600;
+        text-decoration: none;
+        border-radius: 12px;
+        transition: all 0.3s;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+      }
+      .cta-button:hover {
+        background-color: #c09858;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      /* --- SERVICE SECTIONS --- */
+      .service-section {
+        padding: 5rem 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .service-section:nth-child(even) {
+        background-color: rgba(212, 175, 106, 0.05);
+      }
+      .service-header {
+        display: flex;
+        gap: 3rem;
+        align-items: center;
+        margin-bottom: 2rem;
+      }
+      .service-image {
+        flex: 1;
+        max-width: 400px;
+        height: 330px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        color: white;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .service-img-1 {
+        background-image: url(../img/pexels-cottonbro-3993442.jpg);
+        background-size: cover;
+        background-position: initial;
+      }
+
+      .service-img-2 {
+        background-image: url(../img/maksim-chernishev-PaEFID0r2yo-unsplash.jpg);
+        background-size: cover;
+        background-position: initial;
+      }
+
+      .service-img-3 {
+        background-image: url(../img/mariia-belinska-DTxTsduKS9U-unsplash.jpg);
+        background-size: cover;
+        background-position: center;
+      }
+
+      .service-img-4 {
+        background-image: url(../img/hayley-kim-studios-sRSRuxkOuzI-unsplash.jpg);
+        background-size: cover;
+        background-position-y: -19px;
+      }
+
+      .service-info {
+        flex: 1;
+      }
+      .service-info h2 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--charcoal);
+      }
+      .service-info p {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+      }
+      .price-range {
+        font-size: 1.3rem;
+        color: var(--pale-gold);
+        font-weight: 500;
+        margin-top: 1rem;
+      }
+
+      /* --- GALLERY & CAROUSEL --- */
+      .gallery {
+        padding: 5rem 2rem;
+        background-color: var(--charcoal);
+        color: white;
+      }
+      .gallery h2 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 3rem;
+        text-align: center;
+        margin-bottom: 3rem;
+        color: var(--pale-gold);
+      }
+      .carousel {
+        position: relative;
+        max-width: 1000px;
+        margin: 0 auto;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+      .carousel-track {
+        display: flex;
+        transition: transform 0.5s ease;
+      }
+      .carousel-item {
+        min-width: 100%;
+        height: 500px;
+        background: linear-gradient(135deg, var(--pale-gold), #8b7355);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        color: white;
+      }
+      .carousel-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(212, 175, 106, 0.8);
+        color: white;
+        border: none;
+        padding: 1rem;
+        cursor: pointer;
+        font-size: 1.5rem;
+        transition: background-color 0.3s;
+      }
+      .carousel-nav:hover {
+        background-color: var(--pale-gold);
+      }
+      .carousel-nav.prev {
+        left: 0;
+      }
+      .carousel-nav.next {
+        right: 0;
+      }
+
+      /* --- TESTIMONIALS --- */
+      .testimonials {
+        padding: 3rem 2rem;
+        max-width: 1000px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .testimonial {
+        margin: 2rem 0;
+        padding: 2rem;
+        background-color: rgba(245, 241, 232, 0.1);
+        border-radius: 10px;
+      }
+      .testimonial p {
+        font-style: italic;
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+      }
+      .testimonial-author {
+        color: var(--pale-gold);
+        font-weight: 500;
+      }
+
+      /* --- FOOTER --- */
+      footer {
+        background-color: var(--charcoal);
+        color: white;
+        padding: 3rem 2rem;
+      }
+      .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 3rem;
+      }
+      .footer-section h3 {
+        font-family: "Playfair Display", Georgia, serif;
+        color: var(--pale-gold);
+        margin-bottom: 1rem;
+      }
+      .footer-section p,
+      .footer-section a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        display: block;
+        margin: 0.5rem 0;
+      }
+      .footer-section a:hover {
+        opacity: 0.7;
+      }
+      .social-icons {
+        display: flex;
+        gap: 1.65rem;
+        margin-top: 1rem;
+      }
+
+      .fa-square-instagram {
+        color: #C13584;
+      }
+
+      .fa-facebook {
+        color: #1877f2;
+      }
+      .social-icons a {
+        font-size: 26px;
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background-color: var(--pale-gold);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--charcoal);
+        font-weight: bold;
+      }
+      .whatsapp-button {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background-color: var(--pale-gold);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        cursor: pointer;
+        z-index: 1000;
+        transition: all 0.3s;
+        font-size: 2rem;
+        color: white;
+        text-decoration: none;
+      }
+      .whatsapp-button:hover {
+        transform: scale(1.1);
+        background-color: #c09858;
+      }
+
+      /* --- MODAL (POPUP) STİLLERİ --- */
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 2000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(44, 44, 44, 0.8);
+        backdrop-filter: blur(5px);
+      }
+      .modal-content {
+        background-color: var(--cream);
+        margin: 5% auto; /* Mobilde daha iyi görünmesi için margin azaltıldı */
+        padding: 2rem;
+        border: 2px solid var(--pale-gold);
+        width: 90%;
+        max-width: 500px;
+        border-radius: 10px;
+        position: relative;
+        box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
+        animation: fadeIn 0.3s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .close-modal {
+        color: var(--charcoal);
+        float: right;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .close-modal:hover {
+        color: var(--pale-gold);
+      }
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+      .form-group input,
+      .form-group select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-family: "Roboto", sans-serif;
+        font-size: 1rem;
+        background-color: white;
+        outline: none;
+        transition: border-color 0.3s;
+      }
+      .form-group input:focus,
+      .form-group select:focus {
+        border-color: var(--pale-gold);
+      }
+      .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 500;
+        font-size: 0.9rem;
+      }
+      .modal-btn {
+        width: 100%;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      /* --- RESPONSIVE --- */
+      @media (max-width: 768px) {
+        .mobile-menu {
+          display: block;
+        }
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 70px;
+          left: 0;
+          right: 0;
+          background-color: var(--cream);
+          flex-direction: column;
+          padding: 1rem;
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .nav-links.active {
+          display: flex;
+        }
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+        .hero p {
+          font-size: 1.2rem;
+        }
+        .service-header {
+          flex-direction: column;
+        }
+        .service-image {
+          max-width: 100%;
+        }
+        .carousel-item {
+          height: 300px;
+        }
+        .footer-content {
+          grid-template-columns: 1fr;
+        }
+      }

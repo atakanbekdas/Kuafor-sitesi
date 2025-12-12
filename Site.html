@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ziynet Kuaför - Güzellik Salonu</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Ziynet Kuaför</div>
+      <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Doğal Işıltını Bul</h1>
+        <p>Sana en çok yakışan görünümü birlikte yaratalım.</p>
+        <a href="#randevu" class="cta-button" id="openModalBtn">RANDEVU AL</a>
+      </div>
+    </section>
+
+    <section id="hizmetler" class="service-section">
+      <div class="service-header">
+        <div class="service-image service-img-1">SAÇ TASARIMI</div>
+        <div class="service-info">
+          <h2>Saç Tasarımı</h2>
+          <p>
+            Her saç tipine uygun, özenle yapılan kesim ve şekillendirme
+            hizmetlerimizle günlük kullanımda rahat, bakımlı ve şık bir görünüm
+            sunuyoruz.
+          </p>
+          <div class="price-range">₺350 - ₺1.200</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-section">
+      <div class="service-header">
+        <div class="service-info">
+          <h2>Saç Boyama</h2>
+          <p>
+            Doğal tonlardan cesur renklere, saçlarınıza hayat veren profesyonel
+            boyama hizmetleri.
+          </p>
+          <div class="price-range">₺400 - ₺800</div>
+        </div>
+        <div class="service-image service-img-2">SAÇ BOYAMA</div>
+      </div>
+    </section>
+
+    <section class="service-section">
+      <div class="service-header">
+        <div class="service-image service-img-3">MANİKÜR</div>
+        <div class="service-info">
+          <h2>Manikür & Pedikür</h2>
+          <p>
+            Temiz, bakımlı ve estetik bir görünüm için profesyonel manikür ve
+            pedikür uyguluyoruz.
+          </p>
+          <div class="price-range">₺150 - ₺500</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-section">
+      <div class="service-header">
+        <div class="service-info">
+          <h2>Cilt Bakımı & Estetik</h2>
+          <p>
+            Cildinizi gençleştiren ve tazeleyeyin profesyonel bakım
+            uygulamaları.
+          </p>
+          <div class="price-range">₺400 - ₺1500</div>
+        </div>
+        <div class="service-image service-img-4">CİLT BAKIMI</div>
+      </div>
+    </section>
+
+    <section id="galeri" class="gallery">
+      <h2>Galeri</h2>
+      <div class="carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-item">Dış mekan</div>
+          <div class="carousel-item">Klasik İç Mekan</div>
+          <div class="carousel-item">Ekibimiz</div>
+        </div>
+        <button class="carousel-nav prev" onclick="moveCarousel(-1)">‹</button>
+        <button class="carousel-nav next" onclick="moveCarousel(1)">›</button>
+      </div>
+
+      <div class="testimonials">
+        <div class="testimonial">
+          <p>
+            "Dükkan çok ferah ve samimi bir atmosferde. Ne istediğimi tam
+            anlatamasam da kuaförüm gözlemlerine güvenerek harika bir iş
+            çıkardı. Küçük sohbetler ve kahveyle keyifli bir deneyim yaşadım,
+            kesinlikle tekrar gelirim."
+          </p>
+          <div class="testimonial-author">- Şule K.</div>
+        </div>
+        <div class="testimonial">
+          <p>
+            "Dün ilk kez geldim ve sıcacık bir karşılama ile karşılaştım. Saçımı
+            yaparken sohbet o kadar keyifliydi ki zamanın nasıl geçtiğini
+            anlamadım. Sonuç ise tam istediğim gibiydi, burası artık favorim."
+          </p>
+          <div class="testimonial-author">- Selin Y.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="iletisim">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>İletişim</h3>
+          <p>📍 Ataşehir, İçerenköy, Nazar sk, İstanbul</p>
+          <p>📞 (---) --- -- --</p>
+        </div>
+        <div class="footer-section">
+          <h3>Çalışma Saatleri</h3>
+          <p>Pazartesi - Cumartesi: 09:00 - 20:00</p>
+          <p>Pazar: Kapalı</p>
+        </div>
+        <div class="footer-section">
+          <h3>Sosyal Medya</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/905309942548"
+      class="whatsapp-button"
+      title="WhatsApp Destek"
+      >💬</a
+    >
+
+    <div id="appointmentModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2
+          style="
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            color: var(--charcoal);
+            margin-bottom: 1rem;
+          "
+        >
+          Randevu Oluştur
+        </h2>
+        <form id="appointmentForm">
+          <div class="form-group">
+            <label>Adınız</label>
+            <input type="text" id="firstName" placeholder="Adınız" required />
+          </div>
+          <div class="form-group">
+            <label>Soyadınız</label>
+            <input type="text" id="lastName" placeholder="Soyadınız" required />
+          </div>
+          <div class="form-group">
+            <label>Telefon Numarası</label>
+            <input type="tel" id="phoneNumber" placeholder="5XX..." required />
+          </div>
+          <div class="form-group">
+            <label>Hizmet Seçimi</label>
+            <select id="serviceId" required>
+              <option value="" disabled selected>Hizmet Seçiniz</option>
+              <option value="1">Saç Tasarımı</option>
+              <option value="2">Saç Boyama</option>
+              <option value="3">Manikür & Pedikür</option>
+              <option value="4">Cilt Bakımı</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Randevu Tarihi</label>
+            <input type="datetime-local" id="appointmentDate" required />
+          </div>
+          <button type="submit" class="cta-button modal-btn">
+            Talebi Gönder
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      class UIComponent {
+        constructor(elementId) {
+          this.element = document.getElementById(elementId);
+          if (!this.element) {
+            console.warn(`Element with id "${elementId}" not found`);
+          }
+        }
+
+        show() {
+          if (this.element) this.element.style.display = "block";
+        }
+
+        hide() {
+          if (this.element) this.element.style.display = "none";
+        }
+
+        addEventListener(eventType, handler) {
+          if (this.element) {
+            this.element.addEventListener(eventType, handler);
+          }
+        }
+
+        removeEventListener(eventType, handler) {
+          if (this.element) {
+            this.element.removeEventListener(eventType, handler);
+          }
+        }
+
+        toggleClass(className) {
+          if (this.element) {
+            this.element.classList.toggle(className);
+          }
+        }
+
+        addClass(className) {
+          if (this.element) {
+            this.element.classList.add(className);
+          }
+        }
+
+        removeClass(className) {
+          if (this.element) {
+            this.element.classList.remove(className);
+          }
+        }
+      }
+
+      // --- NAVBAR CLASS ---
+      class Navbar extends UIComponent {
+        constructor(
+          navLinksId = "navLinks",
+          menuToggleBtnClass = "menu-toggle"
+        ) {
+          super(navLinksId);
+          this.navLinks = this.element;
+          this.menuToggleBtn = document.querySelector(`.${menuToggleBtnClass}`);
+          this.isOpen = false;
+          this.#init();
+        }
+
+        #init() {
+          this.#setupMenuToggle();
+          this.#setupSmoothScroll();
+          this.#setupOutsideClickClose();
+        }
+
+        #setupMenuToggle() {
+          if (this.menuToggleBtn) {
+            this.menuToggleBtn.addEventListener("click", (e) => {
+              e.preventDefault();
+              this.toggleMenu();
+            });
+          }
+        }
+
+        #setupSmoothScroll() {
+          document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener("click", (e) => {
+              const href = anchor.getAttribute("href");
+              if (href === "#randevu") return;
+
+              e.preventDefault();
+              const target = document.querySelector(href);
+              if (target) {
+                target.scrollIntoView({ behavior: "smooth", block: "start" });
+                this.closeMenu();
+              }
+            });
+          });
+        }
+
+        #setupOutsideClickClose() {
+          document.addEventListener("click", (e) => {
+            if (
+              this.navLinks &&
+              this.menuToggleBtn &&
+              !this.navLinks.contains(e.target) &&
+              !this.menuToggleBtn.contains(e.target)
+            ) {
+              this.closeMenu();
+            }
+          });
+        }
+
+        toggleMenu() {
+          this.isOpen ? this.closeMenu() : this.openMenu();
+        }
+
+        openMenu() {
+          this.addClass("active");
+          this.isOpen = true;
+        }
+
+        closeMenu() {
+          this.removeClass("active");
+          this.isOpen = false;
+        }
+      }
+
+      // --- BASE CAROUSEL CLASS ---
+      class BaseCarousel extends UIComponent {
+        constructor(trackId) {
+          super(trackId);
+          this.track = this.element;
+          this.currentSlide = 0;
+          this.totalSlides = this.track ? this.track.children.length : 0;
+          this.carouselInterval = null;
+          this.autoRotateDelay = 5000;
+        }
+
+        #moveCarousel(direction) {
+          this.currentSlide += direction;
+          if (this.currentSlide < 0) this.currentSlide = this.totalSlides - 1;
+          if (this.currentSlide >= this.totalSlides) this.currentSlide = 0;
+          this.updateSlidePosition();
+        }
+
+        updateSlidePosition() {
+          if (this.track) {
+            this.track.style.transform = `translateX(-${
+              this.currentSlide * 100
+            }%)`;
+          }
+        }
+
+        nextSlide() {
+          this.#moveCarousel(1);
+          this.resetAutoRotateTimer();
+        }
+
+        prevSlide() {
+          this.#moveCarousel(-1);
+          this.resetAutoRotateTimer();
+        }
+
+        resetAutoRotateTimer() {
+          if (this.carouselInterval) {
+            clearInterval(this.carouselInterval);
+          }
+          this.carouselInterval = setInterval(
+            () => this.#moveCarousel(1),
+            this.autoRotateDelay
+          );
+        }
+
+        stopAutoRotate() {
+          if (this.carouselInterval) {
+            clearInterval(this.carouselInterval);
+            this.carouselInterval = null;
+          }
+        }
+
+        startAutoRotate() {
+          this.resetAutoRotateTimer();
+        }
+
+        goToSlide(slideIndex) {
+          if (slideIndex >= 0 && slideIndex < this.totalSlides) {
+            this.currentSlide = slideIndex;
+            this.updateSlidePosition();
+            this.resetAutoRotateTimer();
+          }
+        }
+      }
+
+      // --- AUTO-ROTATING CAROUSEL ---
+      class AutoCarousel extends BaseCarousel {
+        constructor(trackId, options = {}) {
+          super(trackId);
+          this.autoRotateDelay = options.delay || 5000;
+          this.pauseOnHover = options.pauseOnHover !== false;
+          this.navPrevSelector = options.navPrevSelector || ".carousel-prev";
+          this.navNextSelector = options.navNextSelector || ".carousel-next";
+          this.#init();
+        }
+
+        #init() {
+          if (this.totalSlides <= 0) return;
+          this.startAutoRotate();
+          this.#setupNavigationButtons();
+          this.#setupHoverControls();
+        }
+
+        #setupNavigationButtons() {
+          const prevBtn = document.querySelector(this.navPrevSelector);
+          const nextBtn = document.querySelector(this.navNextSelector);
+
+          if (prevBtn) {
+            prevBtn.addEventListener("click", () => this.prevSlide());
+          }
+          if (nextBtn) {
+            nextBtn.addEventListener("click", () => this.nextSlide());
+          }
+        }
+
+        #setupHoverControls() {
+          if (!this.pauseOnHover || !this.track) return;
+
+          this.track.addEventListener("mouseenter", () =>
+            this.stopAutoRotate()
+          );
+          this.track.addEventListener("mouseleave", () =>
+            this.startAutoRotate()
+          );
+        }
+
+        setAutoRotateDelay(delay) {
+          this.autoRotateDelay = delay;
+          this.resetAutoRotateTimer();
+        }
+      }
+
+      // --- BASE MODAL CLASS ---
+      class BaseModal extends UIComponent {
+        constructor(modalId, openBtnId, closeBtnSelector = ".close-modal") {
+          super(modalId);
+          this.modal = this.element;
+          this.openBtn = document.getElementById(openBtnId);
+          this.closeBtn = document.querySelector(closeBtnSelector);
+          this.isOpen = false;
+          this.#init();
+        }
+
+        #init() {
+          this.#setupOpenButton();
+          this.#setupCloseButton();
+          this.#setupOutsideClickClose();
+          this.#setupKeyboardClose();
+        }
+
+        #setupOpenButton() {
+          if (this.openBtn) {
+            this.openBtn.addEventListener("click", (e) => {
+              e.preventDefault();
+              this.open();
+            });
+          }
+        }
+
+        #setupCloseButton() {
+          if (this.closeBtn) {
+            this.closeBtn.addEventListener("click", () => this.close());
+          }
+        }
+
+        #setupOutsideClickClose() {
+          window.addEventListener("click", (event) => {
+            if (event.target === this.modal) {
+              this.close();
+            }
+          });
+        }
+
+        #setupKeyboardClose() {
+          document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && this.isOpen) {
+              this.close();
+            }
+          });
+        }
+
+        open() {
+          if (this.modal) {
+            this.modal.style.display = "block";
+            this.isOpen = true;
+            this.onOpen();
+          }
+        }
+
+        close() {
+          if (this.modal) {
+            this.modal.style.display = "none";
+            this.isOpen = false;
+            this.onClose();
+          }
+        }
+
+        // Hook methods for subclasses
+        onOpen() {}
+        onClose() {}
+      }
+
+      // --- APPOINTMENT MODAL (Çok biçimlilik örneği) ---
+      class AppointmentModal extends BaseModal {
+        constructor(modalId = "appointmentModal", openBtnId = "openModalBtn") {
+          super(modalId, openBtnId);
+          this.formData = {};
+        }
+
+        onOpen() {
+          console.log("Randevu modal açıldı");
+          this.resetForm();
+        }
+
+        onClose() {
+          console.log("Randevu modal kapatıldı");
+        }
+
+        resetForm() {
+          const form = this.modal?.querySelector("form");
+          if (form) form.reset();
+          this.formData = {};
+        }
+
+        getFormData() {
+          const form = this.modal?.querySelector("form");
+          if (!form) return null;
+          return new FormData(form);
+        }
+
+        submitForm(callback) {
+          const formData = this.getFormData();
+          if (formData) {
+            const data = Object.fromEntries(formData);
+            this.formData = data;
+            if (callback) callback(data);
+          }
+        }
+      }
+
+      // --- CONTACT MODAL (Çok biçimlilik örneği) ---
+      class ContactModal extends BaseModal {
+        constructor(modalId = "contactModal", openBtnId = "openContactBtn") {
+          super(modalId, openBtnId);
+          this.messageLog = [];
+        }
+
+        onOpen() {
+          console.log("İletişim modal açıldı");
+        }
+
+        onClose() {
+          console.log("İletişim modal kapatıldı");
+          this.logMessage("Modal kapatıldı");
+        }
+
+        logMessage(message) {
+          const timestamp = new Date().toLocaleTimeString("tr-TR");
+          this.messageLog.push({ message, timestamp });
+        }
+
+        getMessageLog() {
+          return this.messageLog;
+        }
+      }
+
+      // --- INITIALIZATION ---
+      document.addEventListener("DOMContentLoaded", () => {
+        // Navbar başlat
+        const navbar = new Navbar("navLinks", "menu-toggle");
+      });
+
+      // Carousel başlat
+      const carousel = new AutoCarousel("carouselTrack", {
+        delay: 5000,
+        pauseOnHover: true,
+        navPrevSelector: ".carousel-prev",
+        navNextSelector: ".carousel-next",
+      });
+
+      // Appointment Modal başlat
+      const appointmentModal = new AppointmentModal(
+        "appointmentModal",
+        "openModalBtn"
+      );
+
+      // Contact Modal başlat (opsiyonel)
+      const contactModal = new ContactModal("contactModal", "openContactBtn");
+
+      // Global scope'a vermek istersen (optional)
+      window.uiComponents = {
+        navbar,
+        carousel,
+        appointmentModal,
+        contactModal,
+      };
+    </script>
+  </body>
+</html>
+
+
